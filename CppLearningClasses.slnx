@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CppLearningClasses/CppLearningClasses.vcxproj" Id="d19ff005-d501-437f-b096-743eada3b52e" />
+</Solution>
